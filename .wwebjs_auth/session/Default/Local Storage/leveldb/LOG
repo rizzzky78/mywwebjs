@@ -1,0 +1,6 @@
+2026/01/04-18:58:50.730 1b94 Reusing MANIFEST C:\Project\my-wwebjs\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/01/04-18:58:50.731 1b94 Recovering log #13
+2026/01/04-18:58:50.732 1b94 Reusing old log C:\Project\my-wwebjs\.wwebjs_auth\session\Default\Local Storage\leveldb/000013.log 
+2026/01/04-20:29:04.901 b744 Level-0 table #17: started
+2026/01/04-20:29:04.908 b744 Level-0 table #17: 12299 bytes OK
+2026/01/04-20:29:04.912 b744 Delete type=0 #13
