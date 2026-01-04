@@ -11,8 +11,8 @@ coverage
 *.lcov
 
 # auth session storage
-.wwebjs_auth
-.wwebjs_cache
+.wwebjs_auth/
+.wwebjs_cache/
 
 # logs
 logs
